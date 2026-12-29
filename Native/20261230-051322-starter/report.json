@@ -1,0 +1,17 @@
+{
+  "timestamp": "20261230-051334",
+  "id": "14848",
+  "game": "Relay",
+  "mode": "starter",
+  "state": "passed",
+  "run": "20261230-051322-starter",
+  "exitCode": 0,
+  "stopReason": null,
+  "minima": {
+    "ramMiB": 1847,
+    "commitFreeMiB": 16563,
+    "cMiB": 10446,
+    "dMiB": 47571
+  },
+  "elapsed": 11.76
+}

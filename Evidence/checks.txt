@@ -1,0 +1,42 @@
+PASS Starter Unity references
+PASS Reference Unity references
+PASS startup
+PASS contact
+PASS no repeat
+PASS high duck
+PASS low punishes duck
+PASS low jump
+PASS dash cooldown
+PASS pause freeze
+PASS pressure failure
+PASS timeout failure
+PASS brief punch survives high refresh
+PASS catch-up does not repeat buffered strike
+PASS brief pause toggled once
+PASS blur discards pending input
+PASS brief resume
+PASS telegraph captured
+PASS all three relays
+ticks=755 health=100 pressure=0 hits=21
+PASS reset
+PASS menu clear and compact
+PASS guard 1 attack tell
+PASS pause suppresses guard 1
+PASS guard 2 attack tell
+PASS pause suppresses guard 2
+PASS guard 3 attack tell
+PASS pause suppresses guard 3
+PASS R3 deterministic finish retained
+Win state retained Wind=19 High=False
+PASS results clear and compact
+PASS jump impact and counter states
+PASS no residual JUMP 19 or combat text
+PASS pressure recap
+PASS time recap
+PASS health recap
+PASS dash pose
+PASS extended punch pose
+PASS duck pose
+PASS air pose
+PASS opaque continuous sky and mesa coverage
+37 checks passed

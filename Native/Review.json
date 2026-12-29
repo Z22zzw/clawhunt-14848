@@ -1,0 +1,30 @@
+{
+  "id": "14848",
+  "referenceCompilation": true,
+  "engineBuild": true,
+  "starterImport": true,
+  "playerReplay": true,
+  "source": {
+    "Reference/ControlRoom/Assets/AuditFrame.cs": "377f5fd8c1cc3099cc02c27243568cd46972e43f004c711116ede33dd239d2b5",
+    "Reference/ControlRoom/Assets/Desert.cs": "6f043bc34f6cd7e0e0e670d469b6b7216130ece646308b6b27030e416efe9aff",
+    "Reference/ControlRoom/Assets/DesertHost.cs": "eb06d53bd2deff53415811afed4dbe5ec9ccc05990a9659e9c07001bb79ddc36",
+    "Reference/ControlRoom/Assets/Editor/RelayBuild.cs": "4354967749d88a67892f68899053afc45e92538382b145b276ac6afb8e9fe795",
+    "Reference/ControlRoom/Packages/manifest.json": "d6faa8c0e9468b68d4b1c09f10bf97a94c9e104bbccfed2b149f997d6404666d",
+    "Reference/ControlRoom/ProjectSettings/ProjectVersion.txt": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec",
+    "Reference/ControlRoom/ProjectSettings/SceneTemplateSettings.json": "5baf593374ad67246277a435d8d0ded7167696eef6e05d2d245670e490625d8c",
+    "Starter/ControlRoom/Assets/Desert.cs": "ea3c551059a1ff008441ec3dfc6f1fc9b3fefbd0789f4d66ce78565f1ae5a6b3",
+    "Starter/ControlRoom/Assets/DesertHost.cs": "fdc5db8f5dbce9907a7f771fb2e60f51e1e92d36f1f9e3b107eda8ad58abe958",
+    "Starter/ControlRoom/Assets/Editor/RelayBuild.cs": "c8ff441173aa70dc6d9e252d884390627f4947a1632895b6efa0600795668059",
+    "Starter/ControlRoom/Packages/manifest.json": "595a1e348c0e8ba3c0ca767a65e2592f204f6b4f13d0b90e93947b37a9efe577",
+    "Starter/ControlRoom/ProjectSettings/ProjectVersion.txt": "b51164d22c4d2716ba8aee7f0b59d6b7dd0efa8552fd1db2a8c3b123fae3a1ec"
+  },
+  "blocked": [],
+  "manual": [
+    "physical keyboard",
+    "independent visual review"
+  ],
+  "referenceReceipt": "buffer-checks.log",
+  "buildReport": "20261230-051249-build",
+  "playReport": "20261230-051314-play",
+  "machineChecksPassed": true
+}

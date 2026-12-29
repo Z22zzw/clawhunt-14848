@@ -1,0 +1,93 @@
+{
+  "localFilesVerified": 124,
+  "bytes": 70105603,
+  "assembly": "2cb469fd42e445f4c4080a3a6d3f4e152f709652ddf18b1375303f927991572a",
+  "stage": {
+    "build": {
+      "entry": {
+        "at": "20261230-051249",
+        "otherHeavy": [],
+        "ramMiB": 2504,
+        "commitFreeMiB": 17361,
+        "cMiB": 10448,
+        "dMiB": 47660
+      },
+      "minima": {
+        "ramMiB": 1606,
+        "commitFreeMiB": 16435,
+        "cMiB": 10448,
+        "dMiB": 47576
+      },
+      "wallSeconds": 24.37
+    },
+    "play": {
+      "entry": {
+        "at": "20261230-051314",
+        "otherHeavy": [],
+        "ramMiB": 2367,
+        "commitFreeMiB": 17361,
+        "cMiB": 10448,
+        "dMiB": 47577
+      },
+      "minima": {
+        "ramMiB": 2273,
+        "commitFreeMiB": 16989,
+        "cMiB": 10448,
+        "dMiB": 47577
+      },
+      "wallSeconds": 7.39
+    },
+    "starter": {
+      "entry": {
+        "at": "20261230-051322",
+        "otherHeavy": [],
+        "ramMiB": 2398,
+        "commitFreeMiB": 17328,
+        "cMiB": 10448,
+        "dMiB": 47577
+      },
+      "minima": {
+        "ramMiB": 1847,
+        "commitFreeMiB": 16563,
+        "cMiB": 10446,
+        "dMiB": 47571
+      },
+      "wallSeconds": 11.76
+    }
+  },
+  "evidence": {
+    "R3": {
+      "captureSet": "20261230-050130-play",
+      "frames": 6,
+      "darkSkyRows": {
+        "guard-1.png": [
+          142,
+          230
+        ],
+        "guard-2.png": [
+          142,
+          230,
+          318
+        ],
+        "guard-3.png": [
+          142,
+          230,
+          318
+        ]
+      }
+    },
+    "R4": {
+      "captureSet": "20261230-051314-play",
+      "frames": 6,
+      "darkSkyRows": {
+        "guard-1.png": [],
+        "guard-2.png": [],
+        "guard-3.png": []
+      }
+    }
+  },
+  "panelAreaReductionPercent": {
+    "menu": 69.03,
+    "results": 73.63
+  }
+}

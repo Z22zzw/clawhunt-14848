@@ -1,0 +1,19 @@
+{
+  "timestamp": "20261230-051313",
+  "id": "14848",
+  "game": "Relay",
+  "mode": "build",
+  "state": "passed",
+  "run": "20261230-051249-build",
+  "exitCode": 0,
+  "stopReason": null,
+  "minima": {
+    "ramMiB": 1606,
+    "commitFreeMiB": 16435,
+    "cMiB": 10448,
+    "dMiB": 47576
+  },
+  "elapsed": 24.37,
+  "exe": "Reference/ControlRoom/Builds/Win-20261229-211301/Relay.exe",
+  "sha256": "f5f73d8616a2500e0fb0223d83774e2d7f6a74c1bbdad772f4fefc9bf5812036"
+}

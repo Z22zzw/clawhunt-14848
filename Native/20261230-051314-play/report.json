@@ -1,0 +1,78 @@
+{
+  "timestamp": "20261230-051321",
+  "id": "14848",
+  "game": "Relay",
+  "mode": "play",
+  "state": "passed",
+  "run": "20261230-051314-play",
+  "exitCode": 0,
+  "stopReason": null,
+  "minima": {
+    "ramMiB": 2273,
+    "commitFreeMiB": 16989,
+    "cMiB": 10448,
+    "dMiB": 47577
+  },
+  "elapsed": 7.39,
+  "receipts": [
+    "PLAYER FRAME menu 1280x720",
+    "RELAY OK start and movement",
+    "RELAY OK pause",
+    "PLAYER FRAME pause 1280x720",
+    "PLAYER FRAME guard-1 1280x720",
+    "PLAYER FRAME guard-2 1280x720",
+    "PLAYER FRAME guard-3 1280x720",
+    "PLAYER FRAME results 1280x720",
+    "RELAY OK three guards, ticks=755 health=100 hits=21 pressure=0 lows=4 highs=60",
+    "RELAY OK replay reset",
+    "RELAY OK pressure failure",
+    "RELAY OK timeout failure",
+    "RELAY PLAYER PASS"
+  ],
+  "frames": {
+    "guard-1.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "ba198adfb891f2e2bcb9f3097051b6223b53bd52ed73d00f2c1b9f0277b14ac9"
+    },
+    "guard-2.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "5e0afb560401643caa16edf82cae2ebae6380184926001a55eedc04fc98d7c78"
+    },
+    "guard-3.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "da8ffc6fd3de78da6c42c5ec6e59555b482400344b35903faefaf064ec3e7893"
+    },
+    "menu.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "11edf9ff50edb5b3e97459a0674e3ef8b19930ac4f0f6f09ea7ad02fa414797c"
+    },
+    "pause.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "c42a0eac6fd4f6b6e533b3746e41ced62790312e92860f49df2e2bd532b41c30"
+    },
+    "results.png": {
+      "size": [
+        1280,
+        720
+      ],
+      "sha256": "bcf63512f1b39a0d66c4006144b1cd2925116df844012d9bc9c3e4c398344651"
+    }
+  },
+  "exe": "Reference/ControlRoom/Builds/Win-20261229-211301/Relay.exe",
+  "invalidImages": []
+}
